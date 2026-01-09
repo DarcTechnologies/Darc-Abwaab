@@ -1,0 +1,70 @@
+{
+  "players": {
+    "13": {
+      "passes": 1,
+      "timestamps": [
+        3.5076923076923077
+      ]
+    },
+    "7": {
+      "passes": 1,
+      "timestamps": [
+        4.338461538461538
+      ]
+    }
+  },
+  "pairs": {
+    "13->7": {
+      "count": 1,
+      "timestamps": [
+        3.5076923076923077
+      ]
+    },
+    "7->1": {
+      "count": 1,
+      "timestamps": [
+        4.338461538461538
+      ]
+    }
+  },
+  "all_passes": [
+    {
+      "passer": 13,
+      "receiver": 7,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 3.5076923076923077,
+      "t_receive": 4.338461538461538,
+      "travel_cm": 1956.9203567504883,
+      "frames": [
+        38,
+        47
+      ]
+    },
+    {
+      "passer": 7,
+      "receiver": 1,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 4.338461538461538,
+      "t_receive": 8.123076923076923,
+      "travel_cm": 5165.589811325073,
+      "frames": [
+        47,
+        88
+      ]
+    }
+  ],
+  "diag": {
+    "frames": 105,
+    "frames_with_ball": 105,
+    "frames_with_possessor": 93,
+    "candidate_changes": 4,
+    "reject_short_travel": 0,
+    "reject_short_time": 1,
+    "reject_short_possession": 1,
+    "accepted": 2
+  }
+}

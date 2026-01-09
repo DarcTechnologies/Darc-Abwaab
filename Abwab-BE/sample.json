@@ -1,0 +1,192 @@
+{
+  "players": [
+    {
+      "sid": "P001",
+      "team_id": "T01",
+      "total_distance": 10324.5,
+      "avg_speed": 5.6,
+      "max_speed": 8.9,
+      "shooting": 4,
+      "blocking": 2,
+      "goal_count": 1,
+      "possession_percent": 12.5
+    },
+    {
+      "sid": "P002",
+      "team_id": "T01",
+      "total_distance": 9876.3,
+      "avg_speed": 5.3,
+      "max_speed": 8.2,
+      "shooting": 1,
+      "blocking": 3,
+      "goal_count": 0,
+      "possession_percent": 8.7
+    },
+    {
+      "sid": "P003",
+      "team_id": "T01",
+      "total_distance": 11200.1,
+      "avg_speed": 5.8,
+      "max_speed": 9.0,
+      "shooting": 2,
+      "blocking": 1,
+      "goal_count": 0,
+      "possession_percent": 14.3
+    },
+    {
+      "sid": "P004",
+      "team_id": "T01",
+      "total_distance": 8700.9,
+      "avg_speed": 4.9,
+      "max_speed": 7.6,
+      "shooting": 0,
+      "blocking": 2,
+      "goal_count": 0,
+      "possession_percent": 7.1
+    },
+    {
+      "sid": "P005",
+      "team_id": "T01",
+      "total_distance": 9500.2,
+      "avg_speed": 5.1,
+      "max_speed": 8.0,
+      "shooting": 3,
+      "blocking": 0,
+      "goal_count": 1,
+      "possession_percent": 9.8
+    },
+    {
+      "sid": "P006",
+      "team_id": "T02",
+      "total_distance": 10250.6,
+      "avg_speed": 5.7,
+      "max_speed": 8.7,
+      "shooting": 2,
+      "blocking": 1,
+      "goal_count": 1,
+      "possession_percent": 11.2
+    },
+    {
+      "sid": "P007",
+      "team_id": "T02",
+      "total_distance": 10100.4,
+      "avg_speed": 5.5,
+      "max_speed": 8.3,
+      "shooting": 1,
+      "blocking": 2,
+      "goal_count": 0,
+      "possession_percent": 10.6
+    },
+    {
+      "sid": "P008",
+      "team_id": "T02",
+      "total_distance": 10800.0,
+      "avg_speed": 5.6,
+      "max_speed": 8.5,
+      "shooting": 4,
+      "blocking": 1,
+      "goal_count": 2,
+      "possession_percent": 13.1
+    },
+    {
+      "sid": "P009",
+      "team_id": "T02",
+      "total_distance": 9700.3,
+      "avg_speed": 5.2,
+      "max_speed": 7.9,
+      "shooting": 0,
+      "blocking": 2,
+      "goal_count": 0,
+      "possession_percent": 9.3
+    },
+    {
+      "sid": "P010",
+      "team_id": "T02",
+      "total_distance": 9400.7,
+      "avg_speed": 5.0,
+      "max_speed": 8.1,
+      "shooting": 2,
+      "blocking": 1,
+      "goal_count": 1,
+      "possession_percent": 10.2
+    }
+  ],
+  "teams": [
+    {
+      "team_id": "T01",
+      "goals": 2,
+      "blocks": 8,
+      "shots": 10,
+      "possession_percent": 52.4
+    },
+    {
+      "team_id": "T02",
+      "goals": 4,
+      "blocks": 7,
+      "shots": 9,
+      "possession_percent": 47.6
+    }
+  ],
+  "heatmaps": {
+    "player_possession_heatmaps": {
+      "P001": "https://example.com/heatmaps/P001_possession.png",
+      "P002": "https://example.com/heatmaps/P002_possession.png",
+      "P003": "https://example.com/heatmaps/P003_possession.png",
+      "P004": "https://example.com/heatmaps/P004_possession.png",
+      "P005": "https://example.com/heatmaps/P005_possession.png",
+      "P006": "https://example.com/heatmaps/P006_possession.png",
+      "P007": "https://example.com/heatmaps/P007_possession.png",
+      "P008": "https://example.com/heatmaps/P008_possession.png",
+      "P009": "https://example.com/heatmaps/P009_possession.png",
+      "P010": "https://example.com/heatmaps/P010_possession.png"
+    },
+    "player_movement_heatmaps": {
+      "P001": "https://example.com/heatmaps/P001_movement.png",
+      "P002": "https://example.com/heatmaps/P002_movement.png",
+      "P003": "https://example.com/heatmaps/P003_movement.png",
+      "P004": "https://example.com/heatmaps/P004_movement.png",
+      "P005": "https://example.com/heatmaps/P005_movement.png",
+      "P006": "https://example.com/heatmaps/P006_movement.png",
+      "P007": "https://example.com/heatmaps/P007_movement.png",
+      "P008": "https://example.com/heatmaps/P008_movement.png",
+      "P009": "https://example.com/heatmaps/P009_movement.png",
+      "P010": "https://example.com/heatmaps/P010_movement.png"
+    },
+    "team_possession_heatmaps": {
+      "T01": "https://example.com/heatmaps/T01_possession.png",
+      "T02": "https://example.com/heatmaps/T02_possession.png"
+    }
+  },
+  "goals": [
+    {
+      "sid": "P001",
+      "team_id": "T01",
+      "timestamp": "00:12:45"
+    },
+    {
+      "sid": "P005",
+      "team_id": "T01",
+      "timestamp": "00:34:20"
+    },
+    {
+      "sid": "P006",
+      "team_id": "T02",
+      "timestamp": "00:15:18"
+    },
+    {
+      "sid": "P008",
+      "team_id": "T02",
+      "timestamp": "00:22:50"
+    },
+    {
+      "sid": "P008",
+      "team_id": "T02",
+      "timestamp": "00:48:05"
+    },
+    {
+      "sid": "P010",
+      "team_id": "T02",
+      "timestamp": "00:55:32"
+    }
+  ]
+}

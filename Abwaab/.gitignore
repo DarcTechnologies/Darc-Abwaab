@@ -1,0 +1,13 @@
+# Ignore all videos
+*.mp4
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# output_videos/
+# output_videos_kickoff
+# output_videos_newmodel
+# input_videos/
+
+

@@ -1,0 +1,185 @@
+{
+    "players": {
+        "15": {
+            "team_id": "A",
+            "touches": 107,
+            "possession_pct": 5.1025274201239865,
+            "avg_location": [
+                9572.447265625,
+                4023.40087890625
+            ]
+        },
+        "14": {
+            "team_id": "B",
+            "touches": 96,
+            "possession_pct": 4.57796852646638,
+            "avg_location": [
+                7463.28857421875,
+                3562.121337890625
+            ]
+        },
+        "1": {
+            "team_id": "B",
+            "touches": 192,
+            "possession_pct": 9.15593705293276,
+            "avg_location": [
+                6534.22802734375,
+                3496.6201171875
+            ]
+        },
+        "3": {
+            "team_id": "B",
+            "touches": 189,
+            "possession_pct": 9.012875536480687,
+            "avg_location": [
+                7930.74462890625,
+                3813.75
+            ]
+        },
+        "7": {
+            "team_id": "A",
+            "touches": 304,
+            "possession_pct": 14.496900333810206,
+            "avg_location": [
+                8376.09765625,
+                3396.853515625
+            ]
+        },
+        "6": {
+            "team_id": "A",
+            "touches": 75,
+            "possession_pct": 3.5765379113018603,
+            "avg_location": [
+                7409.96728515625,
+                5292.93701171875
+            ]
+        },
+        "2": {
+            "team_id": "B",
+            "touches": 291,
+            "possession_pct": 13.876967095851217,
+            "avg_location": [
+                8186.49462890625,
+                6052.79443359375
+            ]
+        },
+        "16": {
+            "team_id": "B",
+            "touches": 176,
+            "possession_pct": 8.392942298521698,
+            "avg_location": [
+                10392.4189453125,
+                4175.29638671875
+            ]
+        },
+        "5": {
+            "team_id": "A",
+            "touches": 118,
+            "possession_pct": 5.627086313781593,
+            "avg_location": [
+                9273.6884765625,
+                4596.857421875
+            ]
+        },
+        "12": {
+            "team_id": "A",
+            "touches": 57,
+            "possession_pct": 2.7181688125894135,
+            "avg_location": [
+                7815.18359375,
+                1984.60986328125
+            ]
+        },
+        "9": {
+            "team_id": "B",
+            "touches": 139,
+            "possession_pct": 6.628516928946114,
+            "avg_location": [
+                7645.40283203125,
+                2427.58203125
+            ]
+        },
+        "18": {
+            "team_id": "A",
+            "touches": 156,
+            "possession_pct": 7.439198855507868,
+            "avg_location": [
+                5077.158203125,
+                3867.614501953125
+            ]
+        },
+        "4": {
+            "team_id": "A",
+            "touches": 51,
+            "possession_pct": 2.432045779685265,
+            "avg_location": [
+                2853.21435546875,
+                3217.4619140625
+            ]
+        },
+        "20": {
+            "team_id": "A",
+            "touches": 80,
+            "possession_pct": 3.8149737720553167,
+            "avg_location": [
+                4868.75634765625,
+                3304.96533203125
+            ]
+        },
+        "11": {
+            "team_id": "A",
+            "touches": 18,
+            "possession_pct": 0.8583690987124464,
+            "avg_location": [
+                5926.09033203125,
+                5834.39697265625
+            ]
+        },
+        "25": {
+            "team_id": "B",
+            "touches": 30,
+            "possession_pct": 1.4306151645207439,
+            "avg_location": [
+                9779.7373046875,
+                5736.07470703125
+            ]
+        },
+        "26": {
+            "team_id": "B",
+            "touches": 1,
+            "possession_pct": 0.04768717215069146,
+            "avg_location": [
+                10472.34375,
+                5057.7060546875
+            ]
+        },
+        "8": {
+            "team_id": "A",
+            "touches": 13,
+            "possession_pct": 0.619933237958989,
+            "avg_location": [
+                10789.564453125,
+                4396.5546875
+            ]
+        },
+        "27": {
+            "team_id": "A",
+            "touches": 4,
+            "possession_pct": 0.19074868860276584,
+            "avg_location": [
+                5227.3828125,
+                5683.70947265625
+            ]
+        }
+    },
+    "teams": {
+        "A": {
+            "touches": 983,
+            "possession_pct": 46.87649022412971
+        },
+        "B": {
+            "touches": 1114,
+            "possession_pct": 53.12350977587029
+        }
+    }
+}

@@ -1,0 +1,58 @@
+{
+  "players": {
+    "2": {
+      "shots": 1,
+      "timestamps": [
+        38.046541773161884
+      ],
+      "details": [
+        {
+          "sid": 2,
+          "team_id": "B",
+          "timestamp": 38.046541773161884,
+          "start_xy": [
+            9468.904296875,
+            5532.18798828125
+          ],
+          "v0_cmps": 15674.7421875,
+          "angle_to_target_deg": 12.366665787873982,
+          "entered_box": true,
+          "traveled_cm": 1064.1281509399414,
+          "max_lateral_dev_cm": 179.0178680419922,
+          "target_side": "right",
+          "target_rect": [
+            10050.0,
+            1650.0,
+            12000.0,
+            5350.0
+          ],
+          "possession_before_s": 3.613812398944937
+        }
+      ]
+    }
+  },
+  "all_shots": [
+    {
+      "sid": 2,
+      "team_id": "B",
+      "timestamp": 38.046541773161884,
+      "start_xy": [
+        9468.904296875,
+        5532.18798828125
+      ],
+      "v0_cmps": 15674.7421875,
+      "angle_to_target_deg": 12.366665787873982,
+      "entered_box": true,
+      "traveled_cm": 1064.1281509399414,
+      "max_lateral_dev_cm": 179.0178680419922,
+      "target_side": "right",
+      "target_rect": [
+        10050.0,
+        1650.0,
+        12000.0,
+        5350.0
+      ],
+      "possession_before_s": 3.613812398944937
+    }
+  ]
+}

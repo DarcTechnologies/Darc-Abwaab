@@ -1,0 +1,347 @@
+INFO:     Will watch for changes in these directories: ['/home/taahaiqbal27/MTIS/abwab/Abwab-BE']
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     Started reloader process [71474] using WatchFiles
+INFO:     Started server process [71476]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:36658 - "POST /process/start HTTP/1.1" 200 OK
+self.device using:  cuda
+[INFO] Processing (single): uploaded_0979e676a38643d5a402939a53f477e7.mp4
+[INFO] Processing '/home/taahaiqbal27/MTIS/abwab/Abwaab/input_videos/uploaded_0979e676a38643d5a402939a53f477e7.mp4' - 105 frames at 10.83 FPS.
+[INFO] Using PIXEL_TO_METER = 0.03 (m/px).
+assign_teams
+[INFO] Shot stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/shot_stats.json
+[INFO] Goal stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/goal_stats.json
+[INFO] Completed passes saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/passes_completed.json
+:white_check_mark: Output saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/output_with_pitch.mp4
+INFO:     127.0.0.1:35222 - "POST /ingest/player-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/player-model-stats ok: 200
+INFO:     127.0.0.1:35230 - "POST /ingest/team-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/team-model-stats ok: 200
+[OK] Wrote annotated video: /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_0979e676a38643d5a402939a53f477e7.mp4
+[OK] Wrote results JSON:   /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_0979e676a38643d5a402939a53f477e7_results.json
+INFO:     127.0.0.1:35238 - "GET /process/status/546c1c426d874647bf2b5dacac5e9e87 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52160 - "GET /get/player-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_player_id=7 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:33264 - "GET /get/team-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_team_id=B HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:33276 - "GET /get/match-goals/883782ab-e98a-4f6c-ad0a-8ea05886d8f9 HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        operation, self._invalidate_schema_cache_asof
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        operation, name=self._prepared_statement_name_func()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+asyncpg.exceptions.UndefinedColumnError: column "clock_hms" does not exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._prepare_and_execute(operation, parameters)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.UndefinedColumnError'>: column "clock_hms" does not exist
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/uvicorn/protocols/http/httptools_impl.py", line 416, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        self.scope, self.receive, self.send
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/app/core/middleware.py", line 40, in dispatch
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/app/core/middleware.py", line 77, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/routing.py", line 119, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/routing.py", line 105, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/routing.py", line 426, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/fastapi/routing.py", line 312, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/app/routers/get_match_goals.py", line 33, in get_match_goals_for_match
+    rows = await db.execute(
+           ^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/ext/asyncio/session.py", line 449, in execute
+    result = await greenlet_spawn(
+             ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/orm/session.py", line 2258, in _execute_internal
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self._prepare_and_execute(operation, parameters)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/home/taahaiqbal27/MTIS/abwab/Abwab-BE/.venv/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.UndefinedColumnError'>: column "clock_hms" does not exist
+[SQL: 
+            SELECT
+                match_id,
+                m_team_id,
+                m_player_id,
+                clock_hms
+            FROM public.match_goals
+            WHERE match_id = $1
+            ORDER BY clock_hms
+            ]
+[parameters: ('883782ab-e98a-4f6c-ad0a-8ea05886d8f9',)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+INFO:     127.0.0.1:45450 - "GET /get/team-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_team_id=B HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:45538 - "GET /get/team-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_team_id=A HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:36586 - "GET /get/player-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_player_id=7 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:43754 - "GET /get/player-model-stats?match_id=883782ab-e98a-4f6c-ad0a-8ea05886d8f9&m_player_id=11 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:36228 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36242 - "GET /health/db HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36258 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36262 - "POST /process/start HTTP/1.1" 200 OK
+self.device using:  cuda
+INFO:     127.0.0.1:36264 - "GET /process/status/dddc4de724a34b95b9b3074d6eb80510 HTTP/1.1" 200 OK
+[INFO] Processing (single): uploaded_398178d7fa4c4185ac6135d72c7fd0ec.mp4
+[INFO] Processing '/home/taahaiqbal27/MTIS/abwab/Abwaab/input_videos/uploaded_398178d7fa4c4185ac6135d72c7fd0ec.mp4' - 105 frames at 10.83 FPS.
+[INFO] Using PIXEL_TO_METER = 0.03 (m/px).
+assign_teams
+INFO:     127.0.0.1:36270 - "GET /process/status/dddc4de724a34b95b9b3074d6eb80510 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50564 - "GET /process/status/dddc4de724a34b95b9b3074d6eb80510 HTTP/1.1" 200 OK
+[INFO] Shot stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/shot_stats.json
+[INFO] Goal stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/goal_stats.json
+[INFO] Completed passes saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/passes_completed.json
+:white_check_mark: Output saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/output_with_pitch.mp4
+INFO:     127.0.0.1:50572 - "POST /ingest/player-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/player-model-stats ok: 200
+INFO:     127.0.0.1:50584 - "POST /ingest/team-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/team-model-stats ok: 200
+[OK] Wrote annotated video: /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_398178d7fa4c4185ac6135d72c7fd0ec.mp4
+[OK] Wrote results JSON:   /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_398178d7fa4c4185ac6135d72c7fd0ec_results.json
+INFO:     127.0.0.1:50598 - "GET /process/status/dddc4de724a34b95b9b3074d6eb80510 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45766 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45782 - "GET /health/db HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45790 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45794 - "POST /process/start HTTP/1.1" 200 OK
+self.device using:  cuda
+INFO:     127.0.0.1:45800 - "GET /process/status/494ed6c0b1024ab1a261a26848c8ec79 HTTP/1.1" 200 OK
+[INFO] Processing (single): uploaded_062706f3b6784485b3d149754172b7ab.mp4
+[INFO] Processing '/home/taahaiqbal27/MTIS/abwab/Abwaab/input_videos/uploaded_062706f3b6784485b3d149754172b7ab.mp4' - 105 frames at 10.83 FPS.
+[INFO] Using PIXEL_TO_METER = 0.03 (m/px).
+assign_teams
+INFO:     127.0.0.1:45808 - "GET /process/status/494ed6c0b1024ab1a261a26848c8ec79 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42412 - "GET /process/status/494ed6c0b1024ab1a261a26848c8ec79 HTTP/1.1" 200 OK
+[INFO] Shot stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/shot_stats.json
+[INFO] Goal stats saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/goal_stats.json
+[INFO] Completed passes saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/passes_completed.json
+:white_check_mark: Output saved to /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/output_with_pitch.mp4
+INFO:     127.0.0.1:42422 - "POST /ingest/player-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/player-model-stats ok: 200
+INFO:     127.0.0.1:42430 - "POST /ingest/team-model-stats HTTP/1.1" 200 OK
+[INFO] POST /ingest/team-model-stats ok: 200
+[OK] Wrote annotated video: /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_062706f3b6784485b3d149754172b7ab.mp4
+[OK] Wrote results JSON:   /home/taahaiqbal27/MTIS/abwab/Abwaab/output_videos/Inferenced_uploaded_062706f3b6784485b3d149754172b7ab_results.json
+INFO:     127.0.0.1:42432 - "GET /process/status/494ed6c0b1024ab1a261a26848c8ec79 HTTP/1.1" 200 OK

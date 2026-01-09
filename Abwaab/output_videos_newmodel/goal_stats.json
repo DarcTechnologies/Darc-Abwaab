@@ -1,0 +1,142 @@
+{
+  "players": {
+    "2": {
+      "goals": 1,
+      "timestamps": [
+        37.47807690141774
+      ],
+      "details": [
+        {
+          "sid": 2,
+          "team_id": "B",
+          "timestamp": 37.47807690141774,
+          "goal_side": "right",
+          "ball_start_xy": [
+            8972.2958984375,
+            6011.3984375
+          ],
+          "v0_cmps": 216.21824645996094,
+          "angle_to_goal_deg": 16.437536441962013,
+          "possession_before_s": 3.0453475272007893
+        }
+      ]
+    },
+    "15": {
+      "goals": 1,
+      "timestamps": [
+        39.02105298186614
+      ],
+      "details": [
+        {
+          "sid": 15,
+          "team_id": "A",
+          "timestamp": 39.02105298186614,
+          "goal_side": "right",
+          "ball_start_xy": [
+            10738.50390625,
+            3904.451416015625
+          ],
+          "v0_cmps": 1247.5960693359375,
+          "angle_to_goal_deg": 20.713691427452055,
+          "possession_before_s": 0.04060463369601308
+        }
+      ]
+    },
+    "9": {
+      "goals": 1,
+      "timestamps": [
+        51.08062918958127
+      ],
+      "details": [
+        {
+          "sid": 9,
+          "team_id": "B",
+          "timestamp": 51.08062918958127,
+          "goal_side": "right",
+          "ball_start_xy": [
+            11235.955078125,
+            2762.520263671875
+          ],
+          "v0_cmps": 601.2195434570312,
+          "angle_to_goal_deg": 17.928665291397586,
+          "possession_before_s": 0.2030231684800512
+        }
+      ]
+    },
+    "7": {
+      "goals": 1,
+      "timestamps": [
+        52.01453576458952
+      ],
+      "details": [
+        {
+          "sid": 7,
+          "team_id": "A",
+          "timestamp": 52.01453576458952,
+          "goal_side": "right",
+          "ball_start_xy": [
+            11153.6923828125,
+            2973.857421875
+          ],
+          "v0_cmps": 566.0311889648438,
+          "angle_to_goal_deg": 24.275030289516785,
+          "possession_before_s": 0.08120926739202616
+        }
+      ]
+    }
+  },
+  "all_goals": [
+    {
+      "sid": 2,
+      "team_id": "B",
+      "timestamp": 37.47807690141774,
+      "goal_side": "right",
+      "ball_start_xy": [
+        8972.2958984375,
+        6011.3984375
+      ],
+      "v0_cmps": 216.21824645996094,
+      "angle_to_goal_deg": 16.437536441962013,
+      "possession_before_s": 3.0453475272007893
+    },
+    {
+      "sid": 15,
+      "team_id": "A",
+      "timestamp": 39.02105298186614,
+      "goal_side": "right",
+      "ball_start_xy": [
+        10738.50390625,
+        3904.451416015625
+      ],
+      "v0_cmps": 1247.5960693359375,
+      "angle_to_goal_deg": 20.713691427452055,
+      "possession_before_s": 0.04060463369601308
+    },
+    {
+      "sid": 9,
+      "team_id": "B",
+      "timestamp": 51.08062918958127,
+      "goal_side": "right",
+      "ball_start_xy": [
+        11235.955078125,
+        2762.520263671875
+      ],
+      "v0_cmps": 601.2195434570312,
+      "angle_to_goal_deg": 17.928665291397586,
+      "possession_before_s": 0.2030231684800512
+    },
+    {
+      "sid": 7,
+      "team_id": "A",
+      "timestamp": 52.01453576458952,
+      "goal_side": "right",
+      "ball_start_xy": [
+        11153.6923828125,
+        2973.857421875
+      ],
+      "v0_cmps": 566.0311889648438,
+      "angle_to_goal_deg": 24.275030289516785,
+      "possession_before_s": 0.08120926739202616
+    }
+  ]
+}

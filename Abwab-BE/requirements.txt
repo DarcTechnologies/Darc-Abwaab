@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=2.0.36
+asyncpg
+python-dotenv
+pydantic
+psycopg[binary]
+pydantic-settings
+python-multipart
+slowapi
+python-jose[cryptography]
+supabase>=2.6.0
+pytest
+pytest-asyncio
+httpx
+pytest-cov
+google-cloud-storage

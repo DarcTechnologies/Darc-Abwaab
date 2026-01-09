@@ -1,0 +1,10 @@
+# Ignore environment variables
+venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.development
+.env.production
+**/gcs-key.json
+gcs-key.json

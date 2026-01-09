@@ -1,0 +1,431 @@
+{
+  "players": {
+    "15": {
+      "passes": 2,
+      "timestamps": [
+        4.466509706561161,
+        89.81744973557534
+      ]
+    },
+    "7": {
+      "passes": 2,
+      "timestamps": [
+        29.844405766567753,
+        73.61620089086713
+      ]
+    },
+    "16": {
+      "passes": 1,
+      "timestamps": [
+        32.240079154632376
+      ]
+    },
+    "12": {
+      "passes": 1,
+      "timestamps": [
+        41.700958805802834
+      ]
+    },
+    "9": {
+      "passes": 3,
+      "timestamps": [
+        50.87760602110122,
+        64.96741391361688,
+        99.56256182261787
+      ]
+    },
+    "6": {
+      "passes": 3,
+      "timestamps": [
+        88.8835431605671,
+        90.22349607253544,
+        112.51543997164524
+      ]
+    },
+    "2": {
+      "passes": 4,
+      "timestamps": [
+        90.62954240949556,
+        112.10939363468513,
+        113.40874191295747,
+        114.26143922057369
+      ]
+    },
+    "1": {
+      "passes": 1,
+      "timestamps": [
+        100.21223596175403
+      ]
+    },
+    "25": {
+      "passes": 1,
+      "timestamps": [
+        113.85539288361359
+      ]
+    }
+  },
+  "pairs": {
+    "15->14": {
+      "count": 1,
+      "timestamps": [
+        4.466509706561161
+      ]
+    },
+    "7->16": {
+      "count": 1,
+      "timestamps": [
+        29.844405766567753
+      ]
+    },
+    "16->2": {
+      "count": 1,
+      "timestamps": [
+        32.240079154632376
+      ]
+    },
+    "12->7": {
+      "count": 1,
+      "timestamps": [
+        41.700958805802834
+      ]
+    },
+    "9->7": {
+      "count": 1,
+      "timestamps": [
+        50.87760602110122
+      ]
+    },
+    "9->3": {
+      "count": 1,
+      "timestamps": [
+        64.96741391361688
+      ]
+    },
+    "7->1": {
+      "count": 1,
+      "timestamps": [
+        73.61620089086713
+      ]
+    },
+    "6->15": {
+      "count": 1,
+      "timestamps": [
+        88.8835431605671
+      ]
+    },
+    "15->6": {
+      "count": 1,
+      "timestamps": [
+        89.81744973557534
+      ]
+    },
+    "6->2": {
+      "count": 2,
+      "timestamps": [
+        90.22349607253544,
+        112.51543997164524
+      ]
+    },
+    "2->1": {
+      "count": 1,
+      "timestamps": [
+        90.62954240949556
+      ]
+    },
+    "9->1": {
+      "count": 1,
+      "timestamps": [
+        99.56256182261787
+      ]
+    },
+    "1->7": {
+      "count": 1,
+      "timestamps": [
+        100.21223596175403
+      ]
+    },
+    "2->6": {
+      "count": 1,
+      "timestamps": [
+        112.10939363468513
+      ]
+    },
+    "2->25": {
+      "count": 2,
+      "timestamps": [
+        113.40874191295747,
+        114.26143922057369
+      ]
+    },
+    "25->2": {
+      "count": 1,
+      "timestamps": [
+        113.85539288361359
+      ]
+    }
+  },
+  "all_passes": [
+    {
+      "passer": 15,
+      "receiver": 14,
+      "team_from": "A",
+      "team_to": "B",
+      "same_team": false,
+      "t_start": 4.466509706561161,
+      "t_receive": 4.872556043521266,
+      "travel_cm": 675.3189468383789,
+      "frames": [
+        110,
+        120
+      ]
+    },
+    {
+      "passer": 7,
+      "receiver": 16,
+      "team_from": "A",
+      "team_to": "B",
+      "same_team": false,
+      "t_start": 29.844405766567753,
+      "t_receive": 30.575289173095946,
+      "travel_cm": 1515.1544284820557,
+      "frames": [
+        735,
+        753
+      ]
+    },
+    {
+      "passer": 16,
+      "receiver": 2,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 32.240079154632376,
+      "t_receive": 34.43272937421695,
+      "travel_cm": 2664.5723819732666,
+      "frames": [
+        794,
+        848
+      ]
+    },
+    {
+      "passer": 12,
+      "receiver": 7,
+      "team_from": "A",
+      "team_to": "A",
+      "same_team": true,
+      "t_start": 41.700958805802834,
+      "t_receive": 42.43184221233103,
+      "travel_cm": 2663.6605434417725,
+      "frames": [
+        1027,
+        1045
+      ]
+    },
+    {
+      "passer": 9,
+      "receiver": 7,
+      "team_from": "B",
+      "team_to": "A",
+      "same_team": false,
+      "t_start": 50.87760602110122,
+      "t_receive": 51.93332649719749,
+      "travel_cm": 1845.506025314331,
+      "frames": [
+        1253,
+        1279
+      ]
+    },
+    {
+      "passer": 9,
+      "receiver": 3,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 64.96741391361688,
+      "t_receive": 65.49527415166501,
+      "travel_cm": 934.6782646179199,
+      "frames": [
+        1600,
+        1613
+      ]
+    },
+    {
+      "passer": 7,
+      "receiver": 1,
+      "team_from": "A",
+      "team_to": "B",
+      "same_team": false,
+      "t_start": 73.61620089086713,
+      "t_receive": 74.18466576261127,
+      "travel_cm": 1343.2205963134766,
+      "frames": [
+        1813,
+        1827
+      ]
+    },
+    {
+      "passer": 6,
+      "receiver": 15,
+      "team_from": "A",
+      "team_to": "A",
+      "same_team": true,
+      "t_start": 88.8835431605671,
+      "t_receive": 89.81744973557534,
+      "travel_cm": 2704.6934814453125,
+      "frames": [
+        2189,
+        2212
+      ]
+    },
+    {
+      "passer": 15,
+      "receiver": 6,
+      "team_from": "A",
+      "team_to": "A",
+      "same_team": true,
+      "t_start": 89.81744973557534,
+      "t_receive": 90.22349607253544,
+      "travel_cm": 478.49085235595703,
+      "frames": [
+        2212,
+        2222
+      ]
+    },
+    {
+      "passer": 6,
+      "receiver": 2,
+      "team_from": "A",
+      "team_to": "B",
+      "same_team": false,
+      "t_start": 90.22349607253544,
+      "t_receive": 90.62954240949556,
+      "travel_cm": 747.8433723449707,
+      "frames": [
+        2222,
+        2232
+      ]
+    },
+    {
+      "passer": 2,
+      "receiver": 1,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 90.62954240949556,
+      "t_receive": 91.44163508341576,
+      "travel_cm": 985.9237747192383,
+      "frames": [
+        2232,
+        2252
+      ]
+    },
+    {
+      "passer": 9,
+      "receiver": 1,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 99.56256182261787,
+      "t_receive": 100.21223596175403,
+      "travel_cm": 1474.832176208496,
+      "frames": [
+        2452,
+        2468
+      ]
+    },
+    {
+      "passer": 1,
+      "receiver": 7,
+      "team_from": "B",
+      "team_to": "A",
+      "same_team": false,
+      "t_start": 100.21223596175403,
+      "t_receive": 101.22735180415431,
+      "travel_cm": 1203.9312543869019,
+      "frames": [
+        2468,
+        2493
+      ]
+    },
+    {
+      "passer": 2,
+      "receiver": 6,
+      "team_from": "B",
+      "team_to": "A",
+      "same_team": false,
+      "t_start": 112.10939363468513,
+      "t_receive": 112.51543997164524,
+      "travel_cm": 875.190315246582,
+      "frames": [
+        2761,
+        2771
+      ]
+    },
+    {
+      "passer": 6,
+      "receiver": 2,
+      "team_from": "A",
+      "team_to": "B",
+      "same_team": false,
+      "t_start": 112.51543997164524,
+      "t_receive": 113.40874191295747,
+      "travel_cm": 1214.7025051116943,
+      "frames": [
+        2771,
+        2793
+      ]
+    },
+    {
+      "passer": 2,
+      "receiver": 25,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 113.40874191295747,
+      "t_receive": 113.85539288361359,
+      "travel_cm": 545.7631301879883,
+      "frames": [
+        2793,
+        2804
+      ]
+    },
+    {
+      "passer": 25,
+      "receiver": 2,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 113.85539288361359,
+      "t_receive": 114.26143922057369,
+      "travel_cm": 740.6756830215454,
+      "frames": [
+        2804,
+        2814
+      ]
+    },
+    {
+      "passer": 2,
+      "receiver": 25,
+      "team_from": "B",
+      "team_to": "B",
+      "same_team": true,
+      "t_start": 114.26143922057369,
+      "t_receive": 114.62688092383779,
+      "travel_cm": 708.1298675537109,
+      "frames": [
+        2814,
+        2823
+      ]
+    }
+  ],
+  "diag": {
+    "frames": 3033,
+    "frames_with_ball": 2282,
+    "frames_with_possessor": 2126,
+    "candidate_changes": 134,
+    "reject_short_travel": 0,
+    "reject_short_time": 44,
+    "reject_short_possession": 72,
+    "accepted": 18
+  }
+}

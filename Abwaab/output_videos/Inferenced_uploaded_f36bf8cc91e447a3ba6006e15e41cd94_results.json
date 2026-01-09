@@ -1,0 +1,184 @@
+{
+  "video": "uploaded_f36bf8cc91e447a3ba6006e15e41cd94.mp4",
+  "fps": 10.833333333333334,
+  "pixel_to_meter": 0.03,
+  "teams": {
+    "A": [
+      4,
+      5,
+      6,
+      10
+    ],
+    "B": [
+      1,
+      2,
+      3,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "Unknown": []
+  },
+  "players": {
+    "1": {
+      "team_id": "B",
+      "total_distance_m": 12.3452188458254,
+      "avg_speed_mps": 0.9856228750064345,
+      "max_speed_mps": 2.4854908375247757,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.339,
+      "stamina_percentage": 33.9
+    },
+    "2": {
+      "team_id": "B",
+      "total_distance_m": 18.565807503504107,
+      "avg_speed_mps": 1.5381390501392336,
+      "max_speed_mps": 6.364414074508718,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.606,
+      "stamina_percentage": 60.6
+    },
+    "3": {
+      "team_id": "B",
+      "total_distance_m": 15.703376079711475,
+      "avg_speed_mps": 2.263734952783086,
+      "max_speed_mps": 3.167272320121433,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.488,
+      "stamina_percentage": 48.8
+    },
+    "4": {
+      "team_id": "A",
+      "total_distance_m": 15.577129540947078,
+      "avg_speed_mps": 4.331024695322538,
+      "max_speed_mps": 6.574144638748939,
+      "total_active_time_s": 3.507692307692308,
+      "stamina": 0.254,
+      "stamina_percentage": 25.4
+    },
+    "5": {
+      "team_id": "A",
+      "total_distance_m": 0.7734016975039575,
+      "avg_speed_mps": 0.013055897133560384,
+      "max_speed_mps": 0.25294958102706183,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.0,
+      "stamina_percentage": 0.0
+    },
+    "6": {
+      "team_id": "A",
+      "total_distance_m": 14.97973840303923,
+      "avg_speed_mps": 2.949999531429654,
+      "max_speed_mps": 3.755736203345813,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.527,
+      "stamina_percentage": 52.7
+    },
+    "7": {
+      "team_id": "B",
+      "total_distance_m": 14.168204590844377,
+      "avg_speed_mps": 1.6050749116957101,
+      "max_speed_mps": 2.4816204301067355,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.404,
+      "stamina_percentage": 40.4
+    },
+    "8": {
+      "team_id": "B",
+      "total_distance_m": 24.830628538556898,
+      "avg_speed_mps": 5.9823737655868525,
+      "max_speed_mps": 6.650843796146402,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.957,
+      "stamina_percentage": 95.7
+    },
+    "9": {
+      "team_id": "B",
+      "total_distance_m": 8.991420300251468,
+      "avg_speed_mps": 1.7821712658574353,
+      "max_speed_mps": 2.8224593369935276,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.325,
+      "stamina_percentage": 32.5
+    },
+    "10": {
+      "team_id": "A",
+      "total_distance_m": 6.657089346212303,
+      "avg_speed_mps": 1.1242985475237797,
+      "max_speed_mps": 1.2903381563395824,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.2,
+      "stamina_percentage": 20.0
+    },
+    "11": {
+      "team_id": "B",
+      "total_distance_m": 27.084752123284726,
+      "avg_speed_mps": 1.685801815939316,
+      "max_speed_mps": 5.167568240432308,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.738,
+      "stamina_percentage": 73.8
+    },
+    "12": {
+      "team_id": "B",
+      "total_distance_m": 9.940097484385543,
+      "avg_speed_mps": 1.0422092898044228,
+      "max_speed_mps": 1.8148968701315606,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.275,
+      "stamina_percentage": 27.5
+    },
+    "13": {
+      "team_id": "B",
+      "total_distance_m": 22.458087098705725,
+      "avg_speed_mps": 1.291556408810687,
+      "max_speed_mps": 4.174369158486356,
+      "total_active_time_s": 9.599999999999985,
+      "stamina": 0.599,
+      "stamina_percentage": 59.9
+    },
+    "14": {
+      "team_id": "B",
+      "total_distance_m": 13.950875963969409,
+      "avg_speed_mps": 0.6727535984971097,
+      "max_speed_mps": 3.3941252749092623,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.382,
+      "stamina_percentage": 38.2
+    },
+    "15": {
+      "team_id": "B",
+      "total_distance_m": 11.209208858452627,
+      "avg_speed_mps": 1.1567948080587414,
+      "max_speed_mps": 3.4801382152768756,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.357,
+      "stamina_percentage": 35.7
+    },
+    "16": {
+      "team_id": "B",
+      "total_distance_m": 7.426377645678426,
+      "avg_speed_mps": 0.9101061389323633,
+      "max_speed_mps": 1.1522293670373056,
+      "total_active_time_s": 9.599999999999982,
+      "stamina": 0.2,
+      "stamina_percentage": 20.0
+    },
+    "17": {
+      "team_id": "B",
+      "total_distance_m": 12.713659697266367,
+      "avg_speed_mps": 5.832490803787737,
+      "max_speed_mps": 5.832490803787737,
+      "total_active_time_s": 4.430769230769231,
+      "stamina": 0.32,
+      "stamina_percentage": 32.0
+    }
+  }
+}
